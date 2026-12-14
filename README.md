@@ -1,9 +1,9 @@
-<h1 align="center">Bruno Pañart Postigo</h1>
-<p align="center"><b>Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)</b></p>
+<h1 align="center">Bruno Pañart</h1>
+<p align="center"><b>Estudiante DAM</b></p>
 
 ---
 
-¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**. Me centro en el desarrollo web y de aplicaciones, y ahora mismo trabajo en **TeamKin**, mi proyecto final. Me gusta construir cosas desde cero y entender cómo funcionan por dentro. ¡Gracias por pasarte por mi perfil!
+¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**. Me centro en el desarrollo web y de aplicaciones. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
 
 <p align="center"><i>"Talk is cheap. Show me the code."</i> — Linus Torvalds</p>
 
