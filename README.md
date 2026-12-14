@@ -30,5 +30,6 @@ $\color{#5f86b5}\textbf{Aprendiendo ahora}$
 
 $\color{#5f86b5}\textbf{Proyecto destacado}$
 
-**TeamKin** · Proyecto final de DAM<br>
+### *TeamKin*
+**Proyecto final de DAM**<br>
 Aplicación móvil que desarrollaré con las tecnologías del ciclo DAM. Por ahora cuenta con una landing page construida con HTML, CSS y JavaScript.
