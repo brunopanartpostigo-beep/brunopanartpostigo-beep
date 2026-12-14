@@ -12,8 +12,8 @@ Me centro en el desarrollo de aplicaciones móviles y en el desarrollo web. Me g
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&custom_title=Mi%20actividad%20en%20GitHub&locale=es&bg_color=161f2b&border_color=4a6f99&title_color=7a9cc6&icon_color=7a9cc6&text_color=9db8da" />
-    <img src="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&custom_title=Mi%20actividad%20en%20GitHub&locale=es&bg_color=f3f7fc&border_color=7a9cc6&title_color=4a6f99&icon_color=5f86b5&text_color=4a6f99" alt="Estadísticas de GitHub" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&custom_title=Mi%20actividad%20en%20GitHub&card_width=460&locale=es&bg_color=161f2b&border_color=4a6f99&title_color=7a9cc6&icon_color=7a9cc6&text_color=9db8da" />
+    <img src="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&custom_title=Mi%20actividad%20en%20GitHub&card_width=460&locale=es&bg_color=f3f7fc&border_color=7a9cc6&title_color=4a6f99&icon_color=5f86b5&text_color=4a6f99" alt="Estadísticas de GitHub" height="165" />
   </picture>
 </p>
 
