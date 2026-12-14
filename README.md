@@ -1,4 +1,9 @@
-<h1 align="center"><i>Bruno Pañart</i><br><sub>Estudiante DAM</sub></h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <img src="assets/header-light.svg" alt="Bruno Pañart, Estudiante DAM" width="600" />
+  </picture>
+</p>
 
 ¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**.<br>
 Me centro en el desarrollo web y de aplicaciones. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
