@@ -23,4 +23,4 @@ $\color{#5f86b5}\textbf{Herramientas y lenguajes con los que trabajo}$
 $\color{#5f86b5}\textbf{Proyecto destacado}$
 
 **TeamKin** · Proyecto final de DAM
-Landing page del proyecto, construida con HTML, CSS y JavaScript. *(Repositorio privado durante el desarrollo.)*
+Landing page del proyecto, construida con HTML, CSS y JavaScript.
