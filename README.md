@@ -5,8 +5,6 @@
 
 ¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**. Me centro en el desarrollo web y de aplicaciones. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
 
-<p align="center"><i>"Talk is cheap. Show me the code."</i> — Linus Torvalds</p>
-
 > **Estadísticas de mi perfil de GitHub**
 
 <p align="center">
