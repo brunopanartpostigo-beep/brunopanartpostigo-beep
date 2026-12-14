@@ -11,7 +11,10 @@ Me centro en el desarrollo de aplicaciones móviles y en el desarrollo web. Me g
 $\color{#5f86b5}\textbf{Estadísticas de mi perfil}$
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=5f86b5&icon_color=5f86b5&text_color=5f86b5&locale=es" alt="Estadísticas de GitHub" height="165" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&locale=es&bg_color=161f2b&border_color=4a6f99&title_color=7a9cc6&icon_color=7a9cc6&text_color=9db8da" />
+    <img src="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_rank=true&border_radius=10&locale=es&bg_color=f3f7fc&border_color=7a9cc6&title_color=4a6f99&icon_color=5f86b5&text_color=4a6f99" alt="Estadísticas de GitHub" height="165" />
+  </picture>
 </p>
 
 $\color{#5f86b5}\textbf{Herramientas y lenguajes con los que trabajo}$
