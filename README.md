@@ -14,7 +14,7 @@
 > **Herramientas y lenguajes con los que trabajo**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&perline=7" alt="HTML, CSS, JavaScript, Python, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,java,git,github&perline=5" alt="HTML, CSS, Java, Git, GitHub" />
 </p>
 
 > **Proyecto destacado**
