@@ -5,7 +5,7 @@
 
 ¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**. Me centro en el desarrollo web y de aplicaciones. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
 
-> **Estadísticas de mi perfil de GitHub**
+> **Estadísticas de mi perfil**
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=brunopanartpostigo-beep&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub" height="165" />
