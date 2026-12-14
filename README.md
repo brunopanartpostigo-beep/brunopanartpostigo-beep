@@ -6,7 +6,7 @@
 </p>
 
 ¡Hola! Soy Bruno, estudiante del ciclo de grado superior en **Desarrollo de Aplicaciones Multiplataforma**.<br>
-Me centro en el desarrollo web y de aplicaciones. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
+Me centro en el desarrollo de aplicaciones móviles y en el desarrollo web. Me gusta construir cosas desde cero y entender cómo funcionan por dentro.
 
 $\color{#5f86b5}\textbf{Estadísticas de mi perfil}$
 
